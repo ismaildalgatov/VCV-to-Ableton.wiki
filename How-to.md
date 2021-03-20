@@ -1,4 +1,4 @@
-VCV-to-Ableton wiki.
+VCV-to-Ableton wiki:
 
 Installation
 * Download VCV-to-Ableton
