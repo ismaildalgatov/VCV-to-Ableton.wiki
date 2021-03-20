@@ -1,1 +1,1 @@
-![](https://ismaildalgatov.com/img/github/vcv-to-ableton/setting-up-ableton.png)
+![](https://www.ismaildalgatov.com/img/github/vcv-to-ableton/setting-up-ableton.png)
